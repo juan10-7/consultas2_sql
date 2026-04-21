@@ -32,9 +32,17 @@ Ejemplos de consultas SQL
 `SELECT * FROM Empleado WHERE apellidos_empleado IN ("Dias Fontecha", "Rodriguez");`
 ![consulta5](img/consulta5.png "consulta5")
 
+## consulta 5
+`SELECT nombre_empleado FROM Empleado WHERE id_departamento = 11;`
+![consulta6](img/consulta6.png "consulta6")
 
+## consulta 6
+`SELECT * FROM Empleado WHERE apellidos_empleado LIKE 'P%';`
+![consulta7](img/consulta7.png "consulta7")
 
-
+## consulta 7
+``
+![consulta8](img/consulta8.png "consulta8")
 
 
 
@@ -142,8 +150,6 @@ Público Objetivo: Niños de 15 años.
 Estilo Visual: Divertido, colorido, claro y fácil de entender.
 
 Mensaje Principal: El INNER JOIN combina filas de dos o más tablas basándose en una columna relacionada entre ellas. Solo devuelve las filas donde hay una coincidencia.
-
-¡Espero que este plan te sirva de ayuda para crear la imagen explicativa perfecta para tus estudiantes! Si tienes alguna otra pregunta, no dudes en consultarme.
 
 ![INNERJOIN](img/INNERJOIN.png "INNERJOIN")
 
